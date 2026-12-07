@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment
+.env
+.env.local
+
+# Storage outputs
+storage/uploads/*
+storage/masks/*
+storage/previews/*
+storage/reports/*
+storage/projects/*
+!storage/**/.gitkeep
+
+# IDE
+.vscode/
+.idea/
